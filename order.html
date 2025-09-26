@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Place Order — TailorTrack</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <h1>TAILORTRACK</h1>
+    <nav class="nav">
+      <a class="btn" href="index.html">Home</a>
+      <a class="btn" href="status.html">Check Status</a>
+    </nav>
+  </header>
+
+  <main class="page-content">
+    <h2>Place Your Order</h2>
+    <div class="card">
+      <form id="orderForm">
+        <label>Name</label>
+        <input name="name" type="text" required>
+        <label>Phone</label>
+        <input name="phone" type="tel" required>
+        <label>Cloth Type</label>
+        <input name="cloth" type="text" required>
+        <label>Pickup Date</label>
+        <input name="pickupDate" type="date" required>
+        <button class="btn" type="submit">Get Token</button>
+      </form>
+      <div id="orderResult"></div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    &copy; 2025 TailorTrack. All rights reserved.
+  </footer>
+
+</body>
+</html>

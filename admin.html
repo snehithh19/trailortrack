@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tailor Dashboard — TailorTrack</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <h1>TAILORTRACK</h1>
+    <nav class="nav">
+      <a class="btn" href="index.html">Home</a>
+      <a class="btn" href="order.html">Place Order</a>
+    </nav>
+  </header>
+
+  <main class="page-content">
+    <h2>Tailor Dashboard</h2>
+    <div class="card">
+      <form id="adminLogin">
+        <label>Admin Password</label>
+        <input name="adminPass" type="password" required>
+        <button class="btn" type="submit">Login</button>
+      </form>
+
+      <div id="adminArea" style="display:none; margin-top:1rem;">
+        <table>
+          <thead>
+            <tr>
+              <th>Token</th><th>Name</th><th>Cloth</th>
+              <th>Pickup</th><th>Status</th><th>Update</th>
+            </tr>
+          </thead>
+          <tbody id="adminTableBody"></tbody>
+        </table>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    &copy; 2025 TailorTrack. All rights reserved.
+  </footer>
+
+</body>
+</html>

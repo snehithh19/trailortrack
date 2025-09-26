@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Check Status — TailorTrack</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <h1>TAILORTRACK</h1>
+    <nav class="nav">
+      <a class="btn" href="index.html">Home</a>
+      <a class="btn" href="order.html">Place Order</a>
+    </nav>
+  </header>
+
+  <main class="page-content">
+    <h2>Check Your Order Status</h2>
+    <div class="card">
+      <form id="statusForm">
+        <label>Enter Token Number</label>
+        <input name="token" type="text" placeholder="e.g. TK123456" required>
+        <button class="btn" type="submit">Check Status</button>
+      </form>
+      <div id="statusResult"></div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    &copy; 2025 TailorTrack. All rights reserved.
+  </footer>
+
+</body>
+</html>
